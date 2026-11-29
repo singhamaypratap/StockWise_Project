@@ -1,0 +1,45 @@
+{
+  "summary": {
+    "bills": 19,
+    "revenue": 12053.75,
+    "units_sold": 61,
+    "average_bill": 634.41,
+    "products": 15,
+    "units_on_hand": 383,
+    "inventory_value": 42449.0,
+    "low_stock": 5,
+    "out_of_stock": 1
+  },
+  "categories": [
+    {
+      "category": "Grocery",
+      "units": 22,
+      "revenue": 8188.0,
+      "bills": 12
+    },
+    {
+      "category": "Household",
+      "units": 12,
+      "revenue": 1320.0,
+      "bills": 5
+    },
+    {
+      "category": "Beverages",
+      "units": 9,
+      "revenue": 1080.0,
+      "bills": 5
+    },
+    {
+      "category": "Dairy",
+      "units": 8,
+      "revenue": 950.0,
+      "bills": 4
+    },
+    {
+      "category": "Stationery",
+      "units": 10,
+      "revenue": 850.0,
+      "bills": 5
+    }
+  ]
+}

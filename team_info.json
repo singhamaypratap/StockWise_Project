@@ -1,0 +1,64 @@
+{
+  "_help": "Fill every value that still says [FILL]. Save the file. Then run BUILD_DOCUMENTS.bat. Never invent data - evaluators check it.",
+  "team_name": "[FILL: exact team name used in Milestone 1]",
+  "repo_url": "[FILL: https://github.com/your-team/stockwise]",
+  "problem_seen": "[FILL: 1-2 lines - where you saw this problem, e.g. a local kirana / stationery shop, and who faces it]",
+  "members": [
+    {
+      "name": "Amay Pratap Singh",
+      "roll": "S26CSEU2527",
+      "github": "[FILL]",
+      "linkedin": "[FILL: post link]"
+    },
+    {
+      "name": "[FILL]",
+      "roll": "[FILL]",
+      "github": "[FILL]",
+      "linkedin": "[FILL: post link]"
+    },
+    {
+      "name": "[FILL]",
+      "roll": "[FILL]",
+      "github": "[FILL]",
+      "linkedin": "[FILL: post link]"
+    },
+    {
+      "name": "[FILL]",
+      "roll": "[FILL]",
+      "github": "[FILL]",
+      "linkedin": "[FILL: post link]"
+    },
+    {
+      "name": "[FILL]",
+      "roll": "[FILL]",
+      "github": "[FILL]",
+      "linkedin": "[FILL: post link]"
+    }
+  ],
+  "milestone1_changes": "[FILL: 'No change' OR who joined/left and what you changed after feedback]",
+  "user_tests": [
+    {
+      "user": "[FILL: e.g. Shop owner, age group - no names]",
+      "task": "[FILL: what you asked them to do]",
+      "difficulty": "[FILL: what they found hard]",
+      "improvement": "[FILL: what you changed]"
+    },
+    {
+      "user": "[FILL]",
+      "task": "[FILL]",
+      "difficulty": "[FILL]",
+      "improvement": "[FILL]"
+    },
+    {
+      "user": "[FILL]",
+      "task": "[FILL]",
+      "difficulty": "[FILL]",
+      "improvement": "[FILL]"
+    }
+  ],
+  "card_sorting_note": "[FILL: describe YOUR real card-sorting session - who sorted, how many cards, what groups appeared, what surprised you, how long it took]",
+  "extra_bugs": [
+    "[FILL (optional): any bug YOU found while running the app on Windows, and how it was fixed]"
+  ],
+  "contribution_override": null
+}

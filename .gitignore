@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+stockwise.db
+stockwise_error.log
+build/
+dist/
+*.spec
+.venv/

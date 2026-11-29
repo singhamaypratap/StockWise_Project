@@ -1,0 +1,7 @@
+{
+  "products": 100000,
+  "lookups": 200,
+  "list_ms": 171.3,
+  "dict_ms": 0.101,
+  "sqlite_ms": 0.4
+}

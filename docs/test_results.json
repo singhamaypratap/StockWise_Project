@@ -1,0 +1,124 @@
+{
+  "cases": [
+    {
+      "no": "T1",
+      "input": "Add product: Rice, Grocery, 100, 10, 3 (again)",
+      "expected": "Refused as duplicate",
+      "actual": "Error: This product already exists in that category. Use Stock Control to add stock.",
+      "result": "Pass"
+    },
+    {
+      "no": "T2",
+      "input": "Add product with empty name",
+      "expected": "Error message, nothing saved",
+      "actual": "Error: Product name cannot be empty.",
+      "result": "Pass"
+    },
+    {
+      "no": "T3",
+      "input": "Price = -5",
+      "expected": "Error message",
+      "actual": "Error: Unit price cannot be negative.",
+      "result": "Pass"
+    },
+    {
+      "no": "T4",
+      "input": "Price = abc",
+      "expected": "Error message",
+      "actual": "Error: Unit price must be a number (for example 49.50), not 'abc'.",
+      "result": "Pass"
+    },
+    {
+      "no": "T5",
+      "input": "Quantity = 2.5",
+      "expected": "Error: whole number required",
+      "actual": "Error: Quantity must be a whole number (for example 5), not '2.5'.",
+      "result": "Pass"
+    },
+    {
+      "no": "T6",
+      "input": "Search 'gro' (category)",
+      "expected": "Rice found",
+      "actual": "['Rice']",
+      "result": "Pass"
+    },
+    {
+      "no": "T7",
+      "input": "Look up product ID 999 (does not exist)",
+      "expected": "Error: ID does not exist",
+      "actual": "Error: Product ID 999 does not exist.",
+      "result": "Pass"
+    },
+    {
+      "no": "T8",
+      "input": "Stock-in 5 units of Rice",
+      "expected": "New quantity 15",
+      "actual": "15",
+      "result": "Pass"
+    },
+    {
+      "no": "T9",
+      "input": "Stock-out 50 units of Rice (only 15)",
+      "expected": "Refused; stock stays 15",
+      "actual": "Error: Insufficient stock: only 15 unit(s) available, cannot remove 50.",
+      "result": "Pass"
+    },
+    {
+      "no": "T10",
+      "input": "Adjust Rice to counted 12",
+      "expected": "New quantity 12",
+      "actual": "12",
+      "result": "Pass"
+    },
+    {
+      "no": "T11",
+      "input": "Checkout with empty cart",
+      "expected": "Error: cart is empty",
+      "actual": "Error: The cart is empty. Add at least one product before checkout.",
+      "result": "Pass"
+    },
+    {
+      "no": "T12",
+      "input": "Sell 0 units of Pen",
+      "expected": "Error",
+      "actual": "Error: Sale quantity must be greater than zero.",
+      "result": "Pass"
+    },
+    {
+      "no": "T13",
+      "input": "Sell 99 Rice in one bill",
+      "expected": "Refused; stock unchanged",
+      "actual": "Error: Not enough stock for Rice. Available: 12, requested: 99.",
+      "result": "Pass"
+    },
+    {
+      "no": "T14",
+      "input": "Same product on two lines (3 + 3, stock 5)",
+      "expected": "Refused (cannot oversell)",
+      "actual": "Error: Not enough stock for Pen. Available: 5, requested: 6.",
+      "result": "Pass"
+    },
+    {
+      "no": "T15",
+      "input": "Sell 3 Rice + 2 Pen, 10% discount, UPI",
+      "expected": "Total 288.00, invoice created",
+      "actual": "Total 288.00, invoice INV-00001, Rice stock 9, Pen stock 3",
+      "result": "Pass"
+    },
+    {
+      "no": "T16",
+      "input": "Discount = 150 %",
+      "expected": "Error",
+      "actual": "Error: Discount must be between 0 and 100 percent.",
+      "result": "Pass"
+    },
+    {
+      "no": "T17",
+      "input": "Delete product that was sold",
+      "expected": "Refused (sales history)",
+      "actual": "Error: This product has sales history, so it cannot be deleted. Set its stock to zero instead.",
+      "result": "Pass"
+    }
+  ],
+  "unittest_summary": "Ran 45 tests in 0.240s - OK"
+}
