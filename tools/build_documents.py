@@ -50,8 +50,8 @@ FEATURES = [  # id, name, what it does, member index (0-4), main Python function
 ACTS = ["A3", "A4", "A5", "A6", "A7"]
 COLS = ACTS + [f[0] for f in FEATURES] + ["UI", "Test", "PPT"]
 HEAD = {"A3": "Act 3", "A4": "Act 4", "A5": "Act 5", "A6": "Act 6", "A7": "Act 7", "Test": "Testing"}
-LED = {0: ["A3", "F5", "UI"], 1: ["A4", "F1", "F8"], 2: ["A5", "F2", "F7"], 3: ["A6", "F3", "PPT"], 4: ["A7", "F4", "F6", "Test"]}
-HELPED = {0: ["A4", "A7", "F1", "PPT"], 1: ["A3", "A5", "F2", "PPT"], 2: ["A4", "A6", "F3", "UI", "Test"], 3: ["A5", "A7", "F4", "Test"], 4: ["A3", "A6", "F5"]}
+LED = {0: ["A3", "F5", "UI", "PPT"], 1: ["A4", "F1", "F8"], 2: ["A5", "F2", "F7"], 3: ["A6", "F3", "Test"], 4: ["A7", "F4", "F6"]}
+HELPED = {0: ["A4", "F1", "F8"], 1: ["A5", "F2", "F7", "PPT"], 2: ["A6", "F3", "Test", "PPT"], 3: ["A7", "F4", "F6", "PPT"], 4: ["A3", "F5", "UI", "PPT"]}
 
 
 # ---------------------------------------------------------------- helpers
@@ -446,11 +446,11 @@ EVERY WRITE: BEGIN; do all changes; IF any error -> ROLLBACK ELSE COMMIT""", 6.6
     def helpers(*idx):
         return ", ".join(member_label(i) for i in idx)
     acts = [
-        ("Activity 3", "Problem decomposition: modules, features and the Python function behind each", "Section 3 (Features table, Figure 1); Section 5 (flowcharts)", member_label(0), helpers(1, 2, 3, 4)),
-        ("Activity 4", "Data organisation: card sorting, data types (list, tuple, dictionary, class, file) and efficiency comparison", "Section 6 (data-type table, Table 6.1); Section 6 database.py", member_label(1), helpers(0, 2)),
-        ("Activity 5", "Decision tree: input checks and stock rules, written as if-elif-else", "Section 5 (Figure 3); Section 6 (Key code 1, 3, 4)", member_label(2), helpers(0, 3)),
-        ("Activity 6", "Object modelling: Product, CartLine, Cart classes and database records", "Section 6 (Figure 4, Key code 1)", member_label(3), helpers(2, 4)),
-        ("Activity 7", "Data interpretation: charts and tables from sample data, and what they mean", "Section 6 (Figure 5, screenshot 08); Section 7 (test results)", member_label(4), helpers(0, 3)),
+        ("Activity 3", "Problem decomposition: modules, features and the Python function behind each", "Section 3 (Features table, Figure 1); Section 5 (flowcharts)", member_label(0), helpers(4)),
+        ("Activity 4", "Data organisation: card sorting, data types (list, tuple, dictionary, class, file) and efficiency comparison", "Section 6 (data-type table, Table 6.1); Section 6 database.py", member_label(1), helpers(0)),
+        ("Activity 5", "Decision tree: input checks and stock rules, written as if-elif-else", "Section 5 (Figure 3); Section 6 (Key code 1, 3, 4)", member_label(2), helpers(1)),
+        ("Activity 6", "Object modelling: Product, CartLine, Cart classes and database records", "Section 6 (Figure 4, Key code 1)", member_label(3), helpers(2)),
+        ("Activity 7", "Data interpretation: charts and tables from sample data, and what they mean", "Section 6 (Figure 5, screenshot 08); Section 7 (test results)", member_label(4), helpers(3)),
     ]
     table(doc, ["Activity", "What we did on StockWise", "Where it is used in this file", "Led by", "Helped by"],
           [list(a) for a in acts], [1.7, 5.6, 4.6, 2.7, 3.0], 7.6)
