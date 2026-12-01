@@ -6,7 +6,7 @@ Course 2026CSAE100, Group G26, Bennett University (Dr. Shakti Sharma).
 ## Features
 Dashboard (KPIs, 7-day chart, restock list) - Products (add/edit/delete/search) - Stock control (in/out/adjust, history, low-stock alerts) -
 Billing (cart, discount, payment, invoice, automatic stock deduction) - Invoice history + CSV export - Reports (category sales, top products) - full input validation.
-
+Shortcuts: Ctrl+1..6 switch screens, Ctrl+F searches products.
 ## Run
 `py -3 main.py`  (or double-click Run_StockWise_Windows.bat). The database `stockwise.db` is created on first launch. See WINDOWS_SETUP.md.
 

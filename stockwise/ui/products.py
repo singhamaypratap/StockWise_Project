@@ -53,6 +53,7 @@ class ProductsPage(Page):
         tk.Label(bar, text="Search", bg=t.CARD, fg=t.MUTED, font=t.F_SMALL).pack(side="left")
         self.search = tk.StringVar()
         entry = ttk.Entry(bar, textvariable=self.search, width=24)
+        self.search_entry = entry
         entry.pack(side="left", padx=(6, 12))
         self.search.trace_add("write", lambda *_: self.refresh())
         tk.Label(bar, text="Category", bg=t.CARD, fg=t.MUTED, font=t.F_SMALL).pack(side="left")
@@ -130,6 +131,11 @@ class ProductsPage(Page):
         if path:
             exports.export_products_csv(path)
             self.app.notify(f"Products exported to {path}", "success")
+
+    def focus_search(self):
+        """Put the cursor in the search box (Ctrl+F)."""
+        self.search_entry.focus_set()
+        self.search_entry.select_range(0, "end")
 
     def refresh(self):
         cats = ["All"] + inventory.list_categories()
