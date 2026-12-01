@@ -6,7 +6,7 @@ from pathlib import Path
 APP_NAME = "StockWise"
 CURRENCY = "₹"          # Indian Rupee sign
 STORE_NAME = "StockWise Demo Store"
-PAYMENT_METHODS = ("Cash", "UPI", "Card")
+PAYMENT_METHODS = ("Cash", "UPI", "Card", "Net banking")
 
 
 def app_folder() -> Path:
